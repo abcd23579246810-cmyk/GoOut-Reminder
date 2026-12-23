@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #ffb955;
+  --color-success: #2e7d5b;
+  --color-on-success: #ffffff;
+
+  --color-light-primary: #463499;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #5e4db2;
+  --color-light-on-primary-container: #d9d0ff;
+  --color-light-secondary: #6350a7;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #b4a0fe;
+  --color-light-on-secondary-container: #463288;
+  --color-light-tertiary: #613e00;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-tertiary-container: #815300;
+  --color-light-on-tertiary-container: #ffce8e;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-error-container: #ffdad6;
+  --color-light-on-error-container: #93000a;
+  --color-light-background: #fdf8ff;
+  --color-light-on-background: #1c1a28;
+  --color-light-surface: #fdf8ff;
+  --color-light-surface-dim: #ddd7ec;
+  --color-light-surface-bright: #fdf8ff;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #f7f1ff;
+  --color-light-surface-container: #f1ebff;
+  --color-light-surface-container-high: #ebe5fa;
+  --color-light-surface-container-highest: #e6dff4;
+  --color-light-on-surface: #1c1a28;
+  --color-light-surface-variant: #e6e0f0;
+  --color-light-on-surface-variant: #484552;
+  --color-light-outline: #797583;
+  --color-light-outline-variant: #c9c4d4;
+  --color-light-inverse-surface: #312e3e;
+  --color-light-inverse-on-surface: #f4eeff;
+  --color-light-inverse-primary: #c9beff;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  --font-display: "Red Hat Display", "Noto Sans TC", sans-serif;
+  --font-headline: "Red Hat Display", "Noto Sans TC", sans-serif;
+  --font-title: "Commissioner", "Noto Sans TC", sans-serif;
+  --font-body: "Commissioner", "Noto Sans TC", sans-serif;
+  --font-label: "Commissioner", "Noto Sans TC", sans-serif;
+  --font-mono: "Spline Sans Mono", "Noto Sans TC", monospace;
+
+  --text-display-lg: 2.25rem;
+  --text-display-lg--line-height: 2.75rem;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-headline-lg: 1.5rem;
+  --text-headline-lg--line-height: 2rem;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-md: 1.25rem;
+  --text-headline-md--line-height: 1.75rem;
+  --text-headline-md--letter-spacing: 0px;
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.5rem;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.375rem;
+  --text-title-md--letter-spacing: 0px;
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5rem;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+  --text-body-md--letter-spacing: 0.1px;
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1rem;
+  --text-mono-sm--letter-spacing: 0px;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.material-symbols-outlined.is-filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+@keyframes surfaceFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-surface-enter {
+  animation: surfaceFadeIn 200ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-surface-enter {
+    animation: none;
+  }
+}

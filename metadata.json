@@ -1,0 +1,6 @@
+{
+  "name": "出門提醒",
+  "description": "GPS 定位與地點專屬物品提醒清單，協助你在出門前與到達時輕鬆確認隨身物品。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
